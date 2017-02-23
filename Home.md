@@ -4,9 +4,7 @@ Explorations in Data Analysis for Metagenomic Advances in Microbial Ecology (EDA
 
 ##Tutorials
 * Tutorials organized by Learning Goals - WIP <br>
-* Tutorials organized by [[2016 Schedule|Schedule-EDAMAME-2016]] <br>
-* Course [Etherpad](https://public.etherpad-mozilla.org/p/EDAMAME-2016) <br>
-* [Mendeley Group](https://www.mendeley.com/groups/4688421/edamame/) <br>   
+* Tutorials organized by [[2017 Schedule|Schedule-EDAMAME-2017]] <br>
 
 
 ***

@@ -8,20 +8,19 @@
 * [11 August 2017](#26) <br>
 * [12 August 2017](#27) <br>
 
-#### <a name="21"></a> Sunday 10 July 2016
+#### <a name="21"></a> Sunday o6 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
-| 19:00 | Meet & Greet (optional) - PC download and install [MoBaxTerm](http://mobaxterm.mobatek.net/)     |    Carriage House Classroom |
-Enjoy the summer solstice at the lake!
+| 19:00 | Meet & Greet (optional) - Help Session     |    Carriage House Classroom |
 
-#### <a name="22"></a> Monday 11 July 2016
+#### <a name="22"></a> Monday o7 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
-| 09:30 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) (Ashley)    | Carriage House Classroom   |
-| 10:00 | _Lecture_: [Overview of microbial ecology and tutorial dataset](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-11-AM_Ashley_WelcomeLecture.pdf) (Ashley)   | Carriage House Classroom   |
+| 09:30 | _Assessment_: [Front-end] (Ashley)    | Carriage House Classroom   |
+| 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | _Discussion/Group Exercise_: Experimental Design (Adina) <br> Scribe: Jin Choi   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
@@ -32,22 +31,21 @@ Enjoy the summer solstice at the lake!
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
 
-#### <a name="23"></a> Tuesday 12 July 2016
+#### <a name="23"></a> Tuesday o8 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  <br> [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> <br> [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/Github/blob/master/Tutorial.md) (Jackson) <br> Co-Instructor: John, Scribe: Siobhan </br> | Carriage House Classroom   |
-| 10:30 | Break  | Carriage House Classroom   |
-| 11:00 | Continue with GitHub (John)<br> Co-Instructor: Jackson, Scribe: Siobhan </br>| Carriage House Classroom   |
+| 09:00 |    [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss) | Carriage House Classroom 
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | _Tutorial:_ Continue amplicon analysis [QIIME2](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME2.md) (Jackson and John) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy) | Terrace Room (QIIME) and Carriage House Classroom (mothur)  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Lecture_: Overview of amplicon analysis](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-13-AM_Ashley_OverviewOfAmpliconAnalysis.pdf) (Ashley)<br> Co-Instructor: John, Scribe: Taylor </br> | Carriage House Classroom   |
-| 14:00 | [_Tutorial_: Quality checking your (Illumina) data - plus Automation and installing software on an EC2](https://github.com/edamame-course/FastQC/blob/master/final/2016-06-22_FastQC_tutorial.md) (Siobhan) <br> Co-Instructor: Taylor, Scribe: Fan </br>  | Carriage House Classroom   |
-| 16:00 | _Break_  | Fresh air, coffee!   |
+| 13:15 | _Tutorial:_ Continue amplicon analysis [QIIME3](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME3.md) (Jackson and John) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy)  | Terrace Room (QIIME) and Carriage House Classroom (mothur)  |
+| 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | Guest lecture Sarah Evans, Kellogg Biological Station | Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="24"></a>  Wednesday 13 July 2016 -  Amplicon Festival Day!
+#### <a name="24"></a>  Wednesday o9 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -61,7 +59,7 @@ Enjoy the summer solstice at the lake!
 | 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
-#### <a name="25"></a> Thursday 14 July 2016  R Day
+#### <a name="25"></a> Thursday 10 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -77,7 +75,7 @@ Enjoy the summer solstice at the lake!
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
-#### <a name="26"></a> Friday 15 July 2016 Metagenome Awesomeness Day
+#### <a name="26"></a> Friday 11 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -96,7 +94,8 @@ Enjoy the summer solstice at the lake!
 
 
 
-#### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
+#### <a name="27"></a> Saturday 12 August 2017
+
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | Carriage House Classroom - no weekend breakfast at KBS |

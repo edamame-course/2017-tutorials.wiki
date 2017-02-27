@@ -12,21 +12,14 @@
 * Microbial amplicon analysis
     * [Assessing sequencing quality with FastQC (bonus: intro to automation, installing software on the EC2)](https://github.com/edamame-course/FastQC/blob/master/final/2016-06-22_FastQC_tutorial.md)
     * [Subsampling a large amplicon dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling)
-    * [Firing up the QIIME AMI](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/QIIME0.md)
-    * [QIIME workflow overview](https://github.com/edamame-course/Amplicon_Analysis/blob/master/resources/QIIME_flow_chart_2016.pdf)
-    * [QIIME tutorial](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME1.md)
     * [mothur workflow](http://www.mothur.org/wiki/MiSeq_SOP)
 * Microbial shotgun metagenome analysis 
     * [Examples of installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)   
-    * [Demo: using seqtk for subsampling a large metagenome dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/demos/Creating_SubSampled_mg_Data.sh)
     * [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md)
-    * [Digital normalization](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md)
     * [Assembly with MEGAHit](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md)
     * [Evaluating assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md)
     * [Estimating abundance from metagenomes](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md)
-    * [Binning assemblies](https://github.com/edamame-course/metagenome_binning/blob/master/binning_tutorial.md)
-    * [Annotation of assembled reads](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-26-MG_Annotation_Prokka.md)
-    * [Xander for targeted gene assembly](https://github.com/edamame-course/Xander/blob/master/Xander.md)
+   
 * Ecological Statistics with R
     * [R basics](https://github.com/edamame-course/Jones_R_Files)
     * [Visualizations Demo](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-07-01-VisualizationDemo.md)

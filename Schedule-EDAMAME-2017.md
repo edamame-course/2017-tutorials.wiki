@@ -15,6 +15,8 @@
 | 19:00 | Meet & Greet (optional) - Help Session     |    Carriage House Classroom |
 
 #### <a name="22"></a> Monday o7 August 2017
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
 | 10:00 | Shell Warm-Up Exercises 

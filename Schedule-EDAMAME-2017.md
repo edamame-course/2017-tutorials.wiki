@@ -22,8 +22,7 @@
 | 10:00 | Shell Warm-Up Exercises 
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 01:00 | [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
-| 8:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) 
- Co-Instructor Taylor, Scribe: Siobhan </br> [Additional Tutorial](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html)  |  Carriage House Classroom |
+| 8:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md)  |  Carriage House Classroom |
 
 #### <a name="23"></a> Tuesday o8 August 2017
 | Time       | Activity        | Location  |

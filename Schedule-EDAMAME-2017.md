@@ -1,19 +1,12 @@
 
 #Schedule EDAMAME 2016
-* [10 July 2016](#21) <br>
-* [11 July 2016](#22) <br>
-* [12 July 2016](#23) <br>
-* [13 July 2016](#24) <br>
-* [14 July 2016](#25) <br>
-* [15 July 2016](#26) <br>
-* [16 July 2016](#27) <br>
-* [17 July 2016](#28) <br>
-* [18 July 2016](#29) <br>
-* [19 July 2016](#30) <br>
-* [20 July 2016](#01) <br>
-
-##Etherpad
-[Here](https://public.etherpad-mozilla.org/p/EDAMAME-2016)
+* [o6 August 2017](#21) <br>
+* [o7 August 2017](#22) <br>
+* [o8 August 2017](#23) <br>
+* [o9 August 2017](#24) <br>
+* [10 August 2017](#25) <br>
+* [11 August 2017](#26) <br>
+* [12 August 2017](#27) <br>
 
 #### <a name="21"></a> Sunday 10 July 2016
 | Time       | Activity        | Location  |

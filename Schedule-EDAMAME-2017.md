@@ -19,10 +19,10 @@
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
-| 10:00 | Shell Warm-Up Exercises 
+| 10:00 | Shell Warm-Up Exercises (Tracy)
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
-| 19:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md)  |  Carriage House Classroom |
+| 19:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) |  Carriage House Classroom |
 
 #### <a name="23"></a> Tuesday o8 August 2017
 | Time       | Activity        | Location  |

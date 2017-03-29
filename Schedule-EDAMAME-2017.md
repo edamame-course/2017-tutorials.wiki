@@ -26,7 +26,7 @@
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
 | 14:30 | BREAK!   | SUNSHINE!  |
-| 14:45 | TBD   | Carriage House Classroom  |
+| 14:00 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/FastQC/blob/master/final/2016-06-22_FastQC_tutorial.md) (TBD)  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
@@ -51,15 +51,15 @@
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | _Discussion:_ [Metagenomics analyses and workflows](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true) (Adina)|
-| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD) | Carriage House Classroom   |
+| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin) |Carriage House Classroom   |
+| 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin) |Carriage House Classroom   |
-| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin)  | Carriage House Classroom   |
-| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin) | Carriage House Classroom   |
+| 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |Carriage House Classroom   |
+| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin Choi)  | Carriage House Classroom   |
+| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
-| 17:00 |  _Lecture:_ TBD | Carriage House Classroom    |
+| 17:00 |  _Lecture:_ Tracy Teal | Carriage House Classroom    |
 | 18:00 | Dinner  | Kalamazoooooooo |
 | 21:30 | Evening firepit | outside Carriage House   |
 

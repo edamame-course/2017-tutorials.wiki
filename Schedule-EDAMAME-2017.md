@@ -12,30 +12,38 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
-| 19:00 | Meet & Greet (optional) - Help Session     |    Carriage House Classroom |
+| 19:00 | Meet & Greet (optional) - Help Session (Jared, Phil, Adina)    |    Carriage House Classroom |
 
 #### <a name="22"></a> Monday o7 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
-| 10:00 | Shell Warm-Up Exercises (Tracy)
+| 09:00      | Welcome & Introductions     |  Carriage House Classroom |
+| 09:30 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) (Ashley) | Carriage House Classroom   |
+| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Jackson)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
+| 10:30 | _Break_  | GO OUTSIDE!   |
+| 11:00 | Shell Warm-Up Exercises (TBD) |  Carriage House Classroom |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
-| 19:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) |  Carriage House Classroom |
+| 14:30 | BREAK!   | SUNSHINE!  |
+| 14:45 | TBD   | Carriage House Classroom  |
+| 16:00 | Afternoon Break   | Frolic in nature  |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
+
 
 #### <a name="23"></a> Tuesday o8 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 |    [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss) | Carriage House Classroom 
+| 09:00 |  [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss ) | Carriage House Classroom  |
+| 10:45 | Fetching data from NCBI (TBD) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss)  |  Carriage House Classroom |
+| 13:15 | Phyloseq/ data visualization (TBD)  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
+| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday o9 August 2017
@@ -43,17 +51,13 @@
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | _Discussion:_ [Metagenomics analyses and workflows] (https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true) (Adina)|
-| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)
- Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
+| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD) | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |Carriage House Classroom   |
+| 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin) |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin Choi) 
- Co-Instructor TBD, TBD, Scribe: TBD   |Carriage House Classroom   |
-| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin Choi) 
- Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
-| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) 
- Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin) |Carriage House Classroom   |
+| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin)  | Carriage House Classroom   |
+| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin) | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 17:00 |  _Lecture:_ TBD | Carriage House Classroom    |
 | 18:00 | Dinner  | Kalamazoooooooo |
@@ -79,13 +83,16 @@
 #### <a name="26"></a> Friday 11 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
-| 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | _Tutorial:_ Advanced R:  [More ecological statistics and visualizations](https://github.com/ShadeLab/PAPER_LeeSorensen_inprep) (Ashley) | Carriage House Classroom   |
+| 08:00     | Breakfast | McCrary Dining Hall |
+| 09:00 |    [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss) | Carriage House Classroom 
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss ) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:30 | _[Fetching data from NCBI](https://github.com/germs-lab/tutorial-blast-annotation/blob/master/ncbi/index.md)_ (Fan) |  Carriage House Classroom |
-| 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
-| 16:00 | Afternoon Break   | Volleyball |
+| 13:15 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss)  |  Carriage House Classroom |
+| 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
 
 
 
@@ -94,7 +101,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast with Dr. Heather Allen | Carriage House Classroom  |
-| 09:00 | Keynote Speaker:  Dr. Heather Allen  |  Carriage House Classroom |
+| 09:00 | Keynote Speaker:  Dr. Heather Allen, USDA Agricultural Research Service  |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | Course Close Up - Assessment
 | 12:00 | Lunch   | McCrary Dining Hall   |

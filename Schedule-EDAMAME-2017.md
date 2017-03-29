@@ -36,7 +36,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 |  [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) | Carriage House Classroom 
+| 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | Fetching data from NCBI (TBD) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
@@ -50,7 +50,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 08:30 | _Discussion:_ [Metagenomics analyses and workflows] (https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true) (Adina)|
+| 08:30 | _Discussion:_ [Metagenomics analyses and workflows](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true) (Adina)|
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD) | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin) |Carriage House Classroom   |
@@ -84,7 +84,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 |    [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss) | Carriage House Classroom 
+| 09:00 | _Tutorial:_ [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss) | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss ) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |

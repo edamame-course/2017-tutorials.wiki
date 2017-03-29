@@ -51,12 +51,12 @@
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | _Discussion:_ [Metagenomics analyses and workflows](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true) (Adina)|
-| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
+| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD)<br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |Carriage House Classroom   |
+| 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) <br> Co-Instructor: TBD, Scribe: TBD |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |Carriage House Classroom   |
-| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin Choi)  | Carriage House Classroom   |
+| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom   |
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 17:00 |  _Lecture:_ Tracy Teal | Carriage House Classroom    |
@@ -68,12 +68,12 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Subsampling Exercise](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/SubSamplingExercise/SubsamplingExercise.md) </br> <br> [Diversity is not the answer preprint](https://peerj.com/preprints/2287)<br> Co-Instructor John, Scribe: Jackson </br> | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart) <br> Co-Instructor Ashley; Scribe: John  |  Carriage House Classroom |
+| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Subsampling Exercise](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/SubSamplingExercise/SubsamplingExercise.md) </br> <br> [Diversity is not the answer preprint](https://peerj.com/preprints/2287)<br> Scribe: TBD </br> | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart) <br> Scribe: TBD  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
-|10:45 | _Tutorial:_ More R (Stuart) <br> Co-Instructor Ashley;  Scribe: John  | Carriage House Classroom   |
+|10:45 | _Tutorial:_ More R (Stuart) <br> Scribe: TBD  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ Even more R! (Stuart) <br> Co-Instructor Ashley; Scribe: John   | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ Even more R! (Stuart) <br> Scribe: TBD   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
 | 18:00 | Dinner | McCrary Dining Hall |
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |

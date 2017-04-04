@@ -24,9 +24,9 @@
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 11:00 | Shell Warm-Up Exercises (TBD)<br> Co-Instructor: TBD, Scribe: TBD |  Carriage House Classroom |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling)(TBD) </br> Co-Instructor: TBD, Scribe: TBD   | Carriage House Classroom   |
+| 13:00 | _Tutorial_: Introduction to the Shell and cloud computing with EC2 (TBD) </br> Co-Instructor: TBD, Scribe: TBD   | Carriage House Classroom   |
 | 14:30 | _Break_   | SUNSHINE!  |
-| 14:00 | [_Tutorial_: Quality checking your (Illumina) data](https://github.com/edamame-course/FastQC/blob/master/final/2016-06-22_FastQC_tutorial.md) (TBD) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom   |
+| 14:00 | _Tutorial_: More introduction to the Shell  (TBD) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |

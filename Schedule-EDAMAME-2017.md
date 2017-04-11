@@ -22,9 +22,9 @@
 | 09:30 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) | Carriage House Classroom   |
 | 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Jackson)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 11:00 | Shell Warm-Up Exercises (TBD)<br> Co-Instructor: TBD, Scribe: TBD |  Carriage House Classroom |
+| 11:00 | _Tutorial_: Introduction to the Shell (Jared Flater) </br> TA: Phil Colgan   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | _Tutorial_: Introduction to the Shell and cloud computing with EC2 (TBD) </br> Co-Instructor: TBD, Scribe: TBD   | Carriage House Classroom   |
+| 13:00 |Shell Warm-Up Exercises (TBD) <br> |  Carriage House Classroom |
 | 14:30 | _Break_   | SUNSHINE!  |
 | 14:00 | _Tutorial_: More introduction to the Shell  (TBD) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
@@ -36,11 +36,11 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom 
+| 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> TA:  Jared Flater | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | Fetching data from NCBI (TBD) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom  |
+| 10:45 | Fetching data from NCBI (Adina Howe) <br> Co-Instructor: TBD | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | Phyloseq/ data visualization (TBD) <br> Co-Instructor: TBD, Scribe: TBD  |  Carriage House Classroom |
+| 13:15 | Phyloseq/ data visualization (Adina Howe) <br> Co-Instructor: Phil Colgan  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |

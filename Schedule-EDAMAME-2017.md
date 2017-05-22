@@ -51,7 +51,7 @@
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | _Discussion:_ [Targeted gene analyses and workflows - 16S rRNA overview](TBD) (Phil Colgan)|
-| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (TBD)<br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
+| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson Sorensen)<br> Co-Instructor Taylor Dunivni, Scribe: TBD | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Presentation_: [Metagenomics Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) <br> Co-Instructor: TBD, Scribe: TBD |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |

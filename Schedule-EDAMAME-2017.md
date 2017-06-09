@@ -12,57 +12,52 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
-| 19:00 | Meet & Greet (optional) - Help Session (Jared, Phil, Adina)    |    Carriage House Classroom |
+| 19:00 | Meet & Greet  |    Carriage House Classroom |
 
 #### <a name="22"></a> Monday o7 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00      | Welcome & Introductions     |  Carriage House Classroom |
-| 09:30 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) | Carriage House Classroom   |
+| 09:00      | Welcome |  Carriage House Classroom |
+| 09:15 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) | Carriage House Classroom   |
 | 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Jackson)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 11:00 | _Tutorial_: Introduction to the Shell (Jared Flater) </br> TA: Phil Colgan   | Carriage House Classroom  
+| 11:00 | _Tutorial_: Logging into EC2 - Introduction to the Shell (Adina Howe) </br> TA: Phil Colgan   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 |Shell Warm-Up Exercises (TBD) <br> |  Carriage House Classroom |
-| 14:30 | _Break_   | SUNSHINE!  |
-| 14:00 | _Tutorial_: More introduction to the Shell  (TBD) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom   |
+| 13:00 | Shell Tutorial (continued) (Jared Flater) <br> TA:  Phil Colgan |  Carriage House Classroom |
+| 15:30 | Moving Data To and Fro EC2 (Adina Howe) |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
-
+| 19:30 | Lightning get-to-know-you presentations | Carriage House Classroom   |
 
 #### <a name="23"></a> Tuesday o8 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> TA:  Jared Flater | Carriage House Classroom 
-| 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | Fetching data from NCBI (Adina Howe) <br> Co-Instructor: TBD | Carriage House Classroom  |
+| 10:30 | _Break_  | Tea and coffee |
+| 10:45 | Fetching data from NCBI (Adina Howe) <br> Co-Instructor: Phil Colgan | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | Phyloseq/ data visualization (Adina Howe) <br> Co-Instructor: Phil Colgan  |  Carriage House Classroom |
+| 13:15 | Data visualization (Adina Howe) <br> Co-Instructor: Jared Flater  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
-| 21:30 | Evening firepit | outside Carriage House   |
+| 19:30 | _Guest Lecture:_ TBD | Carriage House Classroom   |
+| 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday o9 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 08:30 | _Discussion:_ [Targeted gene analyses and workflows - 16S rRNA overview](TBD) (Phil Colgan)|
+| 08:30 | _Discussion:_ [Sequencing workflows] (Adina Howe) | Carriage House Classroom   |
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson Sorensen)<br> Co-Instructor Taylor Dunivin, Scribe: TBD | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Presentation_: [Metagenomics Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) <br> Co-Instructor: TBD, Scribe: TBD |Carriage House Classroom   |
+| 10:45 | _Tutorial:_  [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) <br> Co-Instructor: TBD, Scribe: TBD |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |Carriage House Classroom   |
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor: TBD, Scribe: TBD | Carriage House Classroom   |
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
-| 17:00 |  _Lecture:_ Tracy Teal | Carriage House Classroom    |
 | 18:00 | Dinner  | Kalamazoooooooo |
-| 21:30 | Evening firepit | outside Carriage House   |
-
 
 #### <a name="25"></a> Thursday 10 August 2017
 | Time       | Activity        | Location  |
@@ -93,7 +88,6 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
-
 
 
 #### <a name="27"></a> Saturday 12 August 2017

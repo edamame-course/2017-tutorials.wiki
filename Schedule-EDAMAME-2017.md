@@ -20,7 +20,7 @@
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome |  Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) | Carriage House Classroom   |
-| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Jackson)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
+| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Tracy)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: Logging into EC2 - Introduction to the Shell (Adina Howe) </br> TA: Phil Colgan   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |

@@ -22,9 +22,9 @@
 | 09:15 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) | Carriage House Classroom   |
 | 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Tracy)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 11:00 | _Tutorial_: Logging into EC2 - Introduction to the Shell (Adina Howe) </br> TA: Phil Colgan   | Carriage House Classroom  
+| 11:00 | _Tutorial_: Logging into EC2 (Adina Howe) </br> TA: Phil Colgan   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | Shell Tutorial (continued) (Jared Flater) <br> TA:  Phil Colgan |  Carriage House Classroom |
+| 13:00 | [Shell Tutorial](https://swcarpentry.github.io/shell-novice/) (Jared Flater) <br> TA:  Phil Colgan |  Carriage House Classroom |
 | 15:30 | Moving Data To and Fro EC2 (Adina Howe) |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
@@ -36,7 +36,7 @@
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> TA:  Jared Flater | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee |
-| 10:45 | Fetching data from NCBI (Adina Howe) <br> Co-Instructor: Phil Colgan | Carriage House Classroom  |
+| 10:45 | [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) (Adina Howe) <br> Co-Instructor: Phil Colgan | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | Data visualization (Adina Howe) <br> Co-Instructor: Jared Flater  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |

@@ -38,7 +38,7 @@
 | 10:30 | _Break_  | Tea and coffee |
 | 10:45 | [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) (Adina Howe) <br> Co-Instructor: Schuyler Smith | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [Data visualization](http://data-lessons.github.io/gapminder-R/) (Adina Howe) <br> Co-Instructor: Jared Flater  |  Carriage House Classroom |
+| 13:15 | [Data visualization](http://germslab.org/gapminder-R/index.html) (Adina Howe) <br> Co-Instructor: Jared Flater  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 19:30 | _Open office hours_: (Taylor and Jackson) | Carriage House Classroom   |

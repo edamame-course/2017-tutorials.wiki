@@ -1,5 +1,5 @@
 
-# Schedule EDAMAME 2016
+# Schedule EDAMAME 2017
 * [o6 August 2017](#21) <br>
 * [o7 August 2017](#22) <br>
 * [o8 August 2017](#23) <br>

@@ -58,6 +58,7 @@
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor Jackson, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | Kalamazoooooooo |
+| 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 10 August 2017
 | Time       | Activity        | Location  |

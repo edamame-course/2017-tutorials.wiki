@@ -25,7 +25,7 @@
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) (Adina Howe) </br> TA: Phil Colgan   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [Shell Tutorial](https://swcarpentry.github.io/shell-novice/) (Jared Flater) <br> TA:  Phil Colgan |  Carriage House Classroom |
-| 15:30 | Moving Data To and Fro EC2 (Adina Howe) |  Carriage House Classroom |
+| 15:30 | [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) (Adina Howe) |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 19:30 | Lightning get-to-know-you presentations | Carriage House Classroom   |

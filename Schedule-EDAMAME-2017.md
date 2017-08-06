@@ -20,7 +20,7 @@
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome |  Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) | Carriage House Classroom   |
-| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Tracy)  [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> 
+| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Tracy)  [Lecture](update link to Tracy's lecture)</br> 
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) (Adina Howe) </br> TA: Phil Colgan   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
@@ -64,12 +64,12 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Subsampling Exercise](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/SubSamplingExercise/SubsamplingExercise.md) </br> <br> [Diversity is not the answer preprint](https://peerj.com/preprints/2287)<br> Scribe: TBD </br> | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart) <br> Scribe: TBD  |  Carriage House Classroom |
+| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html)| Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart)  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
-|10:45 | _Tutorial:_ More R (Stuart) <br> Scribe: TBD  | Carriage House Classroom   |
+|10:45 | _Tutorial:_ More R (Stuart)   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ Even more R! (Stuart) <br> Scribe: TBD   | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
 | 18:00 | Dinner | McCrary Dining Hall |
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |

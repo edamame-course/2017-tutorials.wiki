@@ -41,7 +41,7 @@
 | 13:15 | [Data visualization](http://germslab.org/datavisualization/index.html) (Adina Howe) <br> Co-Instructor: Jared Flater  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 19:30 | _Open office hours_: (Taylor and Jackson) | Carriage House Classroom   |
+| 19:30 | _Open office hours_: Taylor: targeted gene assembly from metagenomes <br> Jackson: Metagenome-assembled genomes | Carriage House Classroom   |
 | 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday 09 August 2017

@@ -1,20 +1,20 @@
 
 # Schedule EDAMAME 2017
-* [o6 August 2017](#21) <br>
-* [o7 August 2017](#22) <br>
-* [o8 August 2017](#23) <br>
-* [o9 August 2017](#24) <br>
+* [06 August 2017](#21) <br>
+* [07 August 2017](#22) <br>
+* [08 August 2017](#23) <br>
+* [09 August 2017](#24) <br>
 * [10 August 2017](#25) <br>
 * [11 August 2017](#26) <br>
 * [12 August 2017](#27) <br>
 
-#### <a name="21"></a> Sunday o6 August 2017
+#### <a name="21"></a> Sunday 06 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
 | 19:00 | Meet & Greet  |    Carriage House Classroom |
 
-#### <a name="22"></a> Monday o7 August 2017
+#### <a name="22"></a> Monday 07 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -30,7 +30,7 @@
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 19:30 | Lightning get-to-know-you presentations | Carriage House Classroom   |
 
-#### <a name="23"></a> Tuesday o8 August 2017
+#### <a name="23"></a> Tuesday 08 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
@@ -44,7 +44,7 @@
 | 19:30 | _Open office hours_: (Taylor and Jackson) | Carriage House Classroom   |
 | 21:00 | Evening firepit | outside Carriage House   |
 
-#### <a name="24"></a>  Wednesday o9 August 2017
+#### <a name="24"></a>  Wednesday 09 August 2017
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |

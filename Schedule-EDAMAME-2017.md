@@ -72,7 +72,7 @@
 |10:45 | _Tutorial:_ More R (Stuart)   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
-| 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
+| 16:00 | Afternoon Break   | Relax! |
 | 18:00 | Dinner | McCrary Dining Hall |
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |

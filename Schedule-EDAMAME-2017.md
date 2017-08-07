@@ -8,6 +8,7 @@
 * [11 August 2017](#26) <br>
 * [12 August 2017](#27) <br>
 
+#### <a name="21"></a> Course notes
 [EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2017)
 #### <a name="21"></a> Sunday 06 August 2017
 | Time       | Activity        | Location  |

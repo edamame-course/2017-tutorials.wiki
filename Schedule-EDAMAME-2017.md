@@ -59,7 +59,7 @@
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor: Jackson | Carriage House Classroom   |
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor Jackson | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
-| 18:00 | Dinner  | Kalamazoooooooo |
+| 17:00 | Dinner  | Kalamazoooooooo |
 | 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 10 August 2017
@@ -73,7 +73,7 @@
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Relax! |
-| 18:00 | Dinner | McCrary Dining Hall |
+| 17:00 | Dinner | McCrary Dining Hall |
 | 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 

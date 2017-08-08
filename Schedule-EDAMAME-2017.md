@@ -43,7 +43,7 @@
 | 13:15 | [Data visualization](http://germslab.org/datavisualization/index.html) (Adina Howe) <br> Co-Instructor: Jared Flater  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 19:00 | _Open office hours_: Taylor: [targeted gene assembly from metagenomes](https://github.com/edamame-course/Xander/blob/master/Xander.md) <br> Jackson: Metagenome-assembled genomes | Carriage House Classroom   |
+| 19:00 | _Open office hours_: Taylor: [targeted gene assembly from metagenomes](https://github.com/edamame-course/Xander/blob/master/Xander.md) <br> Jackson: [Metagenome-assembled genomes](https://github.com/edamame-course/metagenome_binning/blob/master/binning_tutorial.md) | Carriage House Classroom   |
 | 20:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday 09 August 2017

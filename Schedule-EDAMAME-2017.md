@@ -70,6 +70,7 @@
 | 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart)  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
 |10:45 | _Tutorial:_ More R (Stuart)   | Carriage House Classroom   |
+| 11:45 | Group photo | Meet outside Carriage House |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Relax! |

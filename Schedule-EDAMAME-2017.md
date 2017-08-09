@@ -75,7 +75,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017-08-10_Ashley_Diversity.pdf)(Ashley) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html)| Carriage House Classroom   |
+| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev1.pdf)(Ashley) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html)| Carriage House Classroom   |
 | 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart)  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
 |10:45 | _Tutorial:_ More R (Stuart)   | Carriage House Classroom   |

@@ -60,7 +60,7 @@
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor Jackson | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 17:00 | Dinner  | Kalamazoooooooo |
-| 18:00 | [Arcadia](http://arcadiaales.com/kalamazoo/) | Kalamazoo   |
+| 18:00 | Evening out: [Arcadia](http://arcadiaales.com/kalamazoo/) | Kalamazoo   |
 
 #### <a name="25"></a> Thursday 10 August 2017
 | Time       | Activity        | Location  |

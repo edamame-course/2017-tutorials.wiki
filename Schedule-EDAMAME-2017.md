@@ -53,7 +53,7 @@
 | 08:30 | _Discussion:_ Sequencing workflows - Chalk Talk (Adina Howe) | Carriage House Classroom   |
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Jackson Sorensen)<br> Co-Instructor Taylor Dunivin| Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Tutorial:_  [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-sequencing-preprocessing.md) (Jin Choi) <br> Co-Instructor: Jackson, Scribe: TBD |Carriage House Classroom   |
+| 10:45 | _Tutorial:_  [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-sequencing-preprocessing.md) (Jin Choi) <br> Co-Instructor: Jackson  |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-assembly.md) (Jin Choi) <br> Co-Instructor Jackson  |Carriage House Classroom   |
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor: Jackson | Carriage House Classroom   |

@@ -97,6 +97,7 @@
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss)  |  Carriage House Classroom |
 | 16:00 | _Guest Lecture:_ Q&A with James Tiedje (Michigan State)   | Carriage House Classroom |
+| 17:00 | Break!  | Smile! |
 | 18:00 | Dinner with Jim | Carriage house classroom   |
 | 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |

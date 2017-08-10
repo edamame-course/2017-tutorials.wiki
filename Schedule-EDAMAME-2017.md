@@ -82,7 +82,7 @@
 | 11:45 | Group photo | Meet outside Carriage House |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
-| 16:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Relax! |
+| 16:00 | Break | Relax! |
 | 16:15 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Carriage House Classroom  |
 | 17:00 | Dinner | McCrary Dining Hall |
 | 20:00 | Evening out: Bell's | Kalamazoo  |

@@ -85,7 +85,7 @@
 | 16:00 | Break | Relax! |
 | 16:15 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Carriage House Classroom  |
 | 17:00 | Dinner | McCrary Dining Hall |
-| 20:00 | Evening out: Bell's | Kalamazoo  |
+| 18:00 | Evening out: Bell's (optional) | Kalamazoo  |
 
 #### <a name="26"></a> Friday 11 August 2017
 | Time       | Activity        | Location  |

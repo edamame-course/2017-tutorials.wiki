@@ -82,11 +82,10 @@
 | 11:45 | Group photo | Meet outside Carriage House |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
-| 16:00 | Afternoon Break   | Relax! |
+| 16:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Relax! |
+| 16:15 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Carriage House Classroom  |
 | 17:00 | Dinner | McCrary Dining Hall |
-| 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
-| 21:30 | Evening firepit | outside Carriage House   |
-
+| 20:00 | Evening out: Bell's | Kalamazoo  |
 
 #### <a name="26"></a> Friday 11 August 2017
 | Time       | Activity        | Location  |
@@ -98,7 +97,7 @@
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss)  |  Carriage House Classroom |
 | 16:00 | _Guest Lecture:_ Q&A with James Tiedje (Michigan State)   | Carriage House Classroom |
-| 18:00 | Dinner with Jim | McCrary Dining Hall   |
+| 18:00 | Dinner with Jim | Carriage house classroom   |
 | 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 

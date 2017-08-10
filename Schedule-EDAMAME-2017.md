@@ -15,7 +15,7 @@
 * Jared Flater
 * Nicole Ricker
 * Schuyler Smith
-* Jackson Sorenson
+* Jackson Sorensen
 
 #### <a name="21"></a> Course notes
 [EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2017)

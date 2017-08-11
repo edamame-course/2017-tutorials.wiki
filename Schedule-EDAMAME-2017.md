@@ -91,7 +91,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 | _Tutorial:_ [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss) | Carriage House Classroom 
+| 09:00 | _Tutorial:_ [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss)  [Slide](http://bit.ly/EDAMAME_mothur_2017) | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss ) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
